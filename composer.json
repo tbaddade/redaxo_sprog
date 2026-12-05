@@ -1,6 +1,6 @@
 {
     "require": {
-        "symfony/serializer": "^5.3"
+        "symfony/serializer": "^8.2"
     },
     "replace": {
         "symfony/polyfill-ctype": "*",
