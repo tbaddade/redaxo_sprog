@@ -15,7 +15,7 @@ class Abbreviation
 {
     public static function parse($content, $clangId = null)
     {
-        if (!\rex_clang::exists($clangId)) {
+        if (null === $clangId || !\rex_clang::exists($clangId)) {
             $clangId = \rex_clang::getCurrentId();
         }
 
